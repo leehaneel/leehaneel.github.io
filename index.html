@@ -30,14 +30,14 @@ document.addEventListener('DOMContentLoaded',sweep);window.addEventListener('loa
 
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>LEE HAN · Compositor Portfolio</title>
+<title>LEE HAN · Compositing &amp; VFX Portfolio</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -2 28 28'%3E%3Cg%3E%3Ccircle cx='14' cy='6.6' r='4' style='fill:%23f4cd55'/%3E%3Ccircle cx='19.2' cy='10.4' r='4' style='fill:%23f4cd55'/%3E%3Ccircle cx='17.2' cy='16.4' r='4' style='fill:%23f4cd55'/%3E%3Ccircle cx='10.8' cy='16.4' r='4' style='fill:%23f4cd55'/%3E%3Ccircle cx='8.8' cy='10.4' r='4' style='fill:%23f4cd55'/%3E%3C/g%3E%3Ccircle cx='14' cy='12' r='3.1' style='fill:%23ffffff'/%3E%3C/svg%3E">
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAADIUlEQVR4AexTTWgTURCe2dhqzVYQLT2IFyulSMG2qaIHPUqFqqhJ8aAHiwcPnlREFKWCv4de7EEv1bNsAwEr2IuIZxNqtGKLiuBF0YM0Pw1Js+PM24Zmt283SS+CdNl5b+abvy+TWQP+8bNGYG0Cq5pAJhVryyRjtzNvowklojO2mn1umEA+FYsCwQwCXEfEY0pYFyyXih5ulERDBOjdoXDZhvvcvM3bSDCb8CF9iJleX5DdEIFsedMRROjwK8gkdmaLNOjn1+E1CSwkowf4/76QTcUugk3HgWetK+RgBBIjsZIjuQ7uf/oSIIqFeMEelQHf8C8b476jiMaQbyni5uxUMQSjkiO5uWRsTGqxS/v6Esgl6Q4inl+ZxaWXmrl8yDiIuFDmDTw9uuFGly0tgUL6xA6udWU5zKNxM2NjBzS1DSgR3RPhMpHwmqrpQh1DS2CxFDoIwF1A/zRvH4aWrnsgt4jSt53WBwuK0FRaNPaK6hUtAQLa5w2s2CFzl/rVFbtyN7UfBfFVbO+NNvSA5tESQMCEJlZBRrhT3bojyMcDfa3N0YHh9fCKt2da5wvGnC8BONkdR2lV0w0qSz+BbqsIITjLdcoqquqw81+qLLdq5786gPCQL0UEoMiEzqDUdLyuU0tAIsxeazocKm1FoEkuwJCqCuVMGuzsR7bdb3l+mn3vHVD2lwWRJsNGqd2MxNOOY+XpS0CF9iTmbYL9AAhQJQtzI7AwexOK35+wjCu98PkueB8iYw9wDS9ebQcSKCZPdiLiluqEim7nPkHp10uWKRC9grtuhHap4cI8RiABT6yPKX+Nj4thO1Qu8OX7BhJojsTneBF/+mbXchD8aOlNfAsKCySACDYa9oh/AcrzduT8/Jx7y89XwQMJSFC4L/6Yp/BCdK/wll8CpMtefMmeUrlLht9Vk4Akmv3WIIXsbp7IOW54lYiG+PPaLA2UUKGNN+GU+PiTHV63DrrMiDUgubWkLgJSpLUnPhPus8bNvokHrf0TFvYm/ggugv3Pf7dGrGfiMyMTTzfstmYFr0fqJlBPsdXErBH4/ydQay/+AgAA//+7JVk0AAAABklEQVQDAH0JCVCaT8IdAAAAAElFTkSuQmCC">
 <link rel="apple-touch-icon" href="data:image/png;base64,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">
 <meta name="description" content="コンポジター イ・ハン（LEE HAN）のポートフォリオ。ロトスコープ・マットペイント・リムーバルを中心に制作しています。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LEE HAN Portfolio">
-<meta property="og:title" content="Compositing Portfolio | LEE HAN · イ・ハン">
+<meta property="og:title" content="Compositing &amp; VFX Portfolio | LEE HAN">
 <meta property="og:description" content="ロトスコープ・マットペイント・リムーバルを中心に制作しているコンポジターです。">
 <meta property="og:url" content="https://leehaneel.github.io/">
 <meta property="og:image" content="https://leehaneel.github.io/thumbnail.png">
@@ -938,7 +938,7 @@ r.addEventListener('click',function(e){e.preventDefault();body.innerHTML='';var 
 })();
 </script><script>
 (function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;var dlg=document.getElementById('dlg'),body=document.getElementById('dlgb');if(!dlg||!body)return;
-new MutationObserver(function(){if(dlg.open&&body.querySelector('.big.yt,.big.rl')){dlg.animate([{opacity:0,transform:'scale(.96)'},{opacity:1,transform:'none'}],{duration:320,easing:'ease-out'});}}).observe(dlg,{attributes:true,attributeFilter:['open']});})();
+new MutationObserver(function(){if(dlg.open&&body.querySelector('.big.yt,.big.rl')){(document.getElementById('dlgb')||dlg).animate([{opacity:0,transform:'scale(.96)'},{opacity:1,transform:'none'}],{duration:320,easing:'ease-out'});}}).observe(dlg,{attributes:true,attributeFilter:['open']});})();
 </script><script>
 (function(){var dlg=document.getElementById('dlg'),body=document.getElementById('dlgb');if(!dlg||!body)return;var last=null;
 document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-yt],.reel,main button,main a,main [role=button],main [data-full]');if(t)last=t;},true);
@@ -1722,7 +1722,6 @@ a.addEventListener('click',function(){a.classList.remove('jump');void a.offsetWi
 .rf.rf-in{filter:blur(0);opacity:1;transform:none}
 .rf.rf-done{filter:none;transition:none;will-change:auto}
 .su{transition:opacity .45s ease,filter .45s ease,transform .45s cubic-bezier(.2,.7,.2,1)}
-html.spot .su:not(.su-on){opacity:.62;filter:saturate(.72)}
 @media(prefers-reduced-motion:reduce){.rf{filter:none;opacity:1;transform:none;transition:none}.su{transition:none}html.spot .su.su-on{transform:none}}
 </style>
 <script>
@@ -1849,6 +1848,20 @@ html body .hero-t.hbg-on h1.v .ln,html body .hero-t.hbg-on h1.v .tc{color:#fff!i
 <feMerge><feMergeNode in="r"/><feMergeNode in="c"/><feMergeNode in="w"/></feMerge>
 </filter></svg>
 <!--TOUTLINE-END-->
+<style>/* 팝업 버튼: 배경 없이 아이콘만 네온처럼 빛남 */
+#dlg button:focus,#dlg button:focus-visible,#dlg [role=button]:focus-visible{outline:none!important}
+#dlg.cine #dlgx,#dlg .pn,#dlg .vpp{background:transparent!important;border:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;color:#fff!important}
+#dlg.cine #dlgx,#dlg .pn{--neo:0 0 1px rgba(0,40,60,.85),0 0 3px #fff,0 0 8px rgba(40,190,255,1),0 0 18px rgba(40,190,255,.85),0 0 34px rgba(40,190,255,.5);text-shadow:var(--neo);transition:text-shadow .3s,transform .3s}
+#dlg.cine #dlgx{font-size:32px}
+#dlg .pn{width:46px;height:46px;font-size:42px;line-height:1}
+#dlg .vpp svg{width:18px;height:18px;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 7px rgba(40,190,255,.9)) drop-shadow(0 0 14px rgba(40,190,255,.6));transition:filter .3s}
+#dlg .vpp{transition:transform .3s}
+@media(hover:hover){#dlg.cine #dlgx:hover,#dlg .pn:hover{text-shadow:0 0 1px rgba(0,0,0,.55),0 0 4px #fff,0 0 12px #fff,0 0 26px rgba(40,190,255,1),0 0 48px rgba(40,190,255,.75)!important}
+#dlg.cine #dlgx:hover{transform:rotate(90deg)}
+#dlg .pn:hover{transform:translateY(-50%) scale(1.15)}
+#dlg .vpp:hover{transform:scale(1.12)}#dlg .vpp:hover svg{filter:drop-shadow(0 0 3px #fff) drop-shadow(0 0 10px rgba(40,190,255,1)) drop-shadow(0 0 22px rgba(40,190,255,.75))}}
+#dlg.cine #dlgx:focus-visible,#dlg .pn:focus-visible{text-shadow:0 0 4px #fff,0 0 12px #fff,0 0 26px rgba(40,190,255,1)!important}
+</style>
 <!--HEROPV-START-->
 <style>
 /* 첫 화면 헤더: 최신 합성 영상을 배경으로 깔고 제목을 위에 얹음 */
