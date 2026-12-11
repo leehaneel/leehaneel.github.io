@@ -617,22 +617,23 @@ ts.push(setTimeout(end,3700));
 <p class="sub">01</p><h2><span class="hl">Breakdown</span><small class="jp">ブレイクダウン</small></h2>
 
 <div class="bds">
-<article class="bd"><h3>Rotoscoping<small class="bdj">ロトスコープ</small></h3><p class="meta"><span class="mi">使用ツール：Nuke</span><span class="mi">制作期間：1ヶ月</span></p><div class="bs"><button class="bst" type="button" data-img=""><span class="bsl">Plate</span></button><button class="bst" type="button" data-img=""><span class="bsl">Spline</span></button><button class="bst" type="button" data-img=""><span class="bsl">Alpha Matte</span></button><button class="bst" type="button" data-img=""><span class="bsl">Final</span></button></div></article>
-<article class="bd"><h3>Matte Painting 01<small class="bdj">マットペイント 01</small></h3><p class="meta"><span class="mi">使用ツール：Nuke、Maya、Higgsfield</span><span class="mi">制作期間：2ヶ月</span></p><p class="desc">荒廃した市街地を歩く兵士のショットです。Mayaで街並みをモデリングしてカメラアニメーションを付け、そのプレイブラストをもとにHiggsfieldで実写風の背景プレートを生成。グリーンバック素材はキーイングでアルファを抽出し、背景と人物それぞれのグレーディング、影とグレイン、フォグを重ねて、ひとつの画になじませました。</p><div class="bs bs7"><button class="bst vd" type="button" data-vid="img/bd/mp1/01_plate.mp4?v=1201" data-ba="img/bd/mp1/01_model.mp4|img/bd/mp1/01_bg.mp4" aria-label="Matte Painting 01 BG Plateをビフォー・アフターで比較"><img src="img/bd/mp1/01_plate_s.jpg?v=1201" alt="Matte Painting 01 BG Plate（Mayaで制作した背景モデリングとHiggsfieldで生成した背景プレートの比較）" loading="lazy" decoding="async"><span class="bsl">BG Plate</span></button><button class="bst vd" type="button" data-vid="img/bd/mp1/02_matte.mp4?v=1201" aria-label="Matte Painting 01 Alpha Matteを再生"><img src="img/bd/mp1/02_matte_s.jpg?v=1201" alt="Matte Painting 01 Alpha Matte（グリーンバック素材とキーイングで抽出したアルファマット）" loading="lazy" decoding="async"><span class="bsl">Alpha Matte</span></button><button class="bst vd" type="button" data-vid="img/bd/mp1/03_bggrade.mp4" aria-label="Matte Painting 01 BG Gradeを再生"><img src="img/bd/mp1/03_bggrade_s.jpg" alt="Matte Painting 01 BG Grade（背景グレーディング）" loading="lazy" decoding="async"><span class="bsl">BG Grade</span></button><button class="bst vd" type="button" data-vid="img/bd/mp1/04_chargrade.mp4" aria-label="Matte Painting 01 Char Gradeを再生"><img src="img/bd/mp1/04_chargrade_s.jpg" alt="Matte Painting 01 Char Grade（人物グレーディング）" loading="lazy" decoding="async"><span class="bsl">Char Grade</span></button><button class="bst vd" type="button" data-vid="img/bd/mp1/05_shadow.mp4" aria-label="Matte Painting 01 Shadow & Grainを再生"><img src="img/bd/mp1/05_shadow_s.jpg" alt="Matte Painting 01 Shadow & Grain（影・グレイン）" loading="lazy" decoding="async"><span class="bsl">Shadow & Grain</span></button><button class="bst vd" type="button" data-vid="img/bd/mp1/06_fog.mp4" aria-label="Matte Painting 01 Atmosphereを再生"><img src="img/bd/mp1/06_fog_s.jpg" alt="Matte Painting 01 Atmosphere（フォグ）" loading="lazy" decoding="async"><span class="bsl">Atmosphere</span></button><button class="bst vd" type="button" data-vid="img/bd/mp1/07_final.mp4" aria-label="Matte Painting 01 Finalを再生"><video src="img/bd/mp1/07_final.mp4" poster="img/bd/mp1/07_final_s.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video><span class="bsl">Final</span></button></div></article>
-<article class="bd"><h3>Matte Painting 02<small class="bdj">マットペイント 02</small></h3><p class="meta"><span class="mi">使用ツール：Nuke、Maya、Whik Studio</span><span class="mi">制作期間：1ヶ月</span></p><div class="bs"><button class="bst" type="button" data-img=""><span class="bsl">Plate</span></button><button class="bst" type="button" data-img=""><span class="bsl">Layout</span></button><button class="bst" type="button" data-img=""><span class="bsl">Paint</span></button><button class="bst" type="button" data-img=""><span class="bsl">Comp</span></button></div></article>
-<article class="bd"><h3>Removal<small class="bdj">リムーバル</small></h3><p class="meta"><span class="mi">使用ツール：Nuke、Photoshop</span><span class="mi">制作期間：1週間</span></p><div class="bs"><button class="bst" type="button" data-img=""><span class="bsl">Plate</span></button><button class="bst" type="button" data-img=""><span class="bsl">Clean Plate</span></button><button class="bst" type="button" data-img=""><span class="bsl">Patch</span></button><button class="bst" type="button" data-img=""><span class="bsl">Final</span></button></div></article>
+<article class="bd"><h3>Matte Painting 01<small class="bdj">マットペイント 01</small></h3><p class="meta"><span class="mi">使用ツール：Nuke、Maya、Whik Studio</span><span class="mi">制作期間：1ヶ月</span></p><p class="desc">ドローンが現れる実写ショットです。背景は自分で撮影した実写素材を使用。プレートにポータルのエフェクトを加え、Mayaでモデリングしたドローン「BETOLINER-01」にカメラに合わせたアニメーションを付けました。AOVパスに分けてレンダリングし、Nukeでプレートとのカラーマッチ、銃撃エフェクトとグリッチ、グレインを重ねて仕上げました。</p><div class="bs bs7"><button class="bst vd" type="button" data-vid="img/bd/dcomp/01_plate.mp4" aria-label="Matte Painting 01 Plateを再生"><img src="img/bd/dcomp/01_plate_s.jpg" alt="Matte Painting 01 Plate（実写プレート）" loading="lazy" decoding="async"><span class="bsl">Plate</span></button><button class="bst vd" type="button" data-vid="img/bd/dcomp/02_portal.mp4" aria-label="Matte Painting 01 Portal FXを再生"><img src="img/bd/dcomp/02_portal_s.jpg" alt="Matte Painting 01 Portal FX（ポータルエフェクト）" loading="lazy" decoding="async"><span class="bsl">Portal FX</span></button><button class="bst vd" type="button" data-vid="img/bd/dcomp/03_wire.mp4" aria-label="Matte Painting 01 Modeling / Animatingを再生"><img src="img/bd/dcomp/03_wire_s.jpg" alt="Matte Painting 01 Modeling / Animating（ドローンのモデリング・アニメーション（ワイヤー））" loading="lazy" decoding="async"><span class="bsl">Modeling / Animating</span></button><button class="bst vd" type="button" data-vid="img/bd/dcomp/04_aov.mp4" aria-label="Matte Painting 01 AOV Passesを再生"><img src="img/bd/dcomp/04_aov_s.jpg" alt="Matte Painting 01 AOV Passes（AOVパス）" loading="lazy" decoding="async"><span class="bsl">AOV Passes</span></button><button class="bst vd" type="button" data-vid="img/bd/dcomp/05_colormatch.mp4" aria-label="Matte Painting 01 Color Matchを再生"><img src="img/bd/dcomp/05_colormatch_s.jpg" alt="Matte Painting 01 Color Match（カラーマッチ）" loading="lazy" decoding="async"><span class="bsl">Color Match</span></button><button class="bst vd" type="button" data-vid="img/bd/dcomp/06_fx.mp4" aria-label="Matte Painting 01 Gun FX & Glitchを再生"><img src="img/bd/dcomp/06_fx_s.jpg" alt="Matte Painting 01 Gun FX & Glitch（ガンエフェクト・グリッチ）" loading="lazy" decoding="async"><span class="bsl">Gun FX & Glitch</span></button><button class="bst vd" type="button" data-vid="img/bd/dcomp/final.mp4" aria-label="Matte Painting 01 Finalを再生"><video src="img/bd/dcomp/final_s.mp4" poster="img/bd/dcomp/final_s.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video><span class="bsl">Final</span></button></div></article>
+<article class="bd"><h3>Matte Painting 02<small class="bdj">マットペイント 02</small></h3><p class="meta"><span class="mi">使用ツール：Nuke、Maya、Higgsfield</span><span class="mi">制作期間：2ヶ月</span></p><p class="desc">荒廃した市街地を歩く兵士のショットです。Mayaで街並みをモデリングしてカメラアニメーションを付け、そのプレイブラストをもとにHiggsfieldのSeedanceで実写風の背景プレートを生成。グリーンバック素材はキーイングでアルファを抽出し、背景と人物それぞれのグレーディング、影とグレイン、フォグを重ねて、ひとつの画になじませました。</p><div class="bs bs7"><button class="bst vd" type="button" data-vid="img/bd/mp1/01_plate.mp4?v=1201" data-ba="img/bd/mp1/01_model.mp4|img/bd/mp1/01_bg.mp4" aria-label="Matte Painting 02 BG Plateをビフォー・アフターで比較"><img src="img/bd/mp1/01_plate_s.jpg?v=1201" alt="Matte Painting 02 BG Plate（Mayaで制作した背景モデリングとHiggsfieldで生成した背景プレートの比較）" loading="lazy" decoding="async"><span class="bsl">BG Plate</span></button><button class="bst vd" type="button" data-vid="img/bd/mp1/02_matte.mp4?v=1201" aria-label="Matte Painting 02 Alpha Matteを再生"><img src="img/bd/mp1/02_matte_s.jpg?v=1201" alt="Matte Painting 02 Alpha Matte（グリーンバック素材とキーイングで抽出したアルファマット）" loading="lazy" decoding="async"><span class="bsl">Alpha Matte</span></button><button class="bst vd" type="button" data-vid="img/bd/mp1/03_bggrade.mp4" aria-label="Matte Painting 02 BG Gradeを再生"><img src="img/bd/mp1/03_bggrade_s.jpg" alt="Matte Painting 02 BG Grade（背景グレーディング）" loading="lazy" decoding="async"><span class="bsl">BG Grade</span></button><button class="bst vd" type="button" data-vid="img/bd/mp1/04_chargrade.mp4" aria-label="Matte Painting 02 Char Gradeを再生"><img src="img/bd/mp1/04_chargrade_s.jpg" alt="Matte Painting 02 Char Grade（人物グレーディング）" loading="lazy" decoding="async"><span class="bsl">Char Grade</span></button><button class="bst vd" type="button" data-vid="img/bd/mp1/05_shadow.mp4" aria-label="Matte Painting 02 Shadow & Grainを再生"><img src="img/bd/mp1/05_shadow_s.jpg" alt="Matte Painting 02 Shadow & Grain（影・グレイン）" loading="lazy" decoding="async"><span class="bsl">Shadow & Grain</span></button><button class="bst vd" type="button" data-vid="img/bd/mp1/06_fog.mp4" aria-label="Matte Painting 02 Atmosphereを再生"><img src="img/bd/mp1/06_fog_s.jpg" alt="Matte Painting 02 Atmosphere（フォグ）" loading="lazy" decoding="async"><span class="bsl">Atmosphere</span></button><button class="bst vd" type="button" data-vid="img/bd/mp1/07_final.mp4" aria-label="Matte Painting 02 Finalを再生"><video src="img/bd/mp1/07_final.mp4" poster="img/bd/mp1/07_final_s.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video><span class="bsl">Final</span></button></div></article>
+<article class="bd"><h3>Removal<small class="bdj">リムーバル</small></h3><p class="meta"><span class="mi">使用ツール：Nuke、Photoshop</span><span class="mi">制作期間：1週間</span></p><p class="desc">実写映像から不要な人物を消すリムーバル作業です。トラッキングとクリーンプレートを使い、背景のパースや光の変化になじむよう、フレームごとに確認しながら仕上げました。</p><div class="bs"><button class="bst vd" type="button" data-vid="img/bd/removal/final.mp4" aria-label="Removal Finalを再生"><video src="img/bd/removal/final_s.mp4" poster="img/bd/removal/final_s.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video><span class="bsl">Final</span></button></div></article>
+
+<article class="bd"><h3>Rotoscoping<small class="bdj">ロトスコープ</small></h3><p class="meta"><span class="mi">使用ツール：Nuke</span><span class="mi">制作期間：1ヶ月</span></p><p class="desc">動く人物をNukeのRotoで一コマずつ切り抜いたロトスコープ作業です。髪や手先などの細かい輪郭やモーションブラーの部分まで、エッジが自然に見えるよう調整しました。</p><div class="bs"><button class="bst vd" type="button" data-vid="img/bd/roto/final.mp4" aria-label="Rotoscoping Finalを再生"><video src="img/bd/roto/final_s.mp4" poster="img/bd/roto/final_s.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video><span class="bsl">Final</span></button></div></article>
 </div>
 </section>
 
 <section id="modeling">
 <p class="sub">02</p><h2><span class="hl">Modeling</span><small class="jp">モデリング</small></h2>
 <div class="mgrid">
-<article class="mcard"><div class="mp2"><button type="button" class="mv3" data-bd-ja="img/bd/drone/breakdown.mp4?v=1208" data-bd-en="img/bd/drone/breakdown_en.mp4?v=1208" data-bd-poster="img/bd/drone/breakdown_s.jpg?v=1204" data-glb="img/model/drone_wire.glb" data-glb-tex="img/model/drone_tex.glb" data-lux="70" data-look="dark" data-start="tex" data-title="BETOLINER-01" aria-label="BETOLINER-01を3D Viewerで見る"><img src="img/model/drone_s.jpg?v=1204b" alt="BETOLINER-01のテクスチャモデル（3D Viewer）" loading="lazy" decoding="async"><video class="mv3v" data-src="img/model/drone_turn.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="mtg">Texture</span><span class="v3go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>3D VIEW</span></button></div><h3><span class="mno">00</span>BETOLINER-01</h3><p class="mmeta">ドラッグで360°回転できる3D Viewer · モデリング・ブレイクダウン動画つき</p><p class="tl">Maya · V-Ray · Substance Painter</p><p class="desc">ドローン「BETOLINER-01」のモデリング工程をまとめたブレイクダウンです。基本の球体からブロックアウト、シールド、アーム・ホイール・ガンのディテール、スムージング、テクスチャリングまでの流れを、各段階のポリゴン数とあわせて紹介しています。Webでもリアルタイムで閲覧できるよう、GLB形式に書き出して最適化しています。</p></article><article class="mcard"><div class="mp2"><button type="button" class="mv2" data-full="img/model/bus_r.jpg" data-label="Render" aria-label="IN THE BUSのRenderを拡大"><img src="img/model/bus_r_s.jpg" alt="バスの片隅で（Render）" loading="lazy" decoding="async"><span class="mtg">Render</span></button><button type="button" class="mv2 w" data-full="img/model/bus_w.jpg" data-label="Wireframe" aria-label="IN THE BUSのWireframeを拡大"><img src="img/model/bus_w_s.jpg" alt="バスの片隅で（Wireframe）" loading="lazy" decoding="async"><span class="mtg">Wireframe</span></button></div><h3><span class="mno">01</span>IN THE BUS</h3><p class="mmeta"><b>制作時間 19H</b>モデリング 10H · テクスチャ 8H · ライティング/レンダリング 1H</p><p class="tl">Maya · V-Ray · Substance Painter</p></article>
-<article class="mcard"><div class="mp2"><button type="button" class="mv2" data-full="img/model/toaster_r.jpg" data-label="Render" aria-label="TIGER KAK-A100のRenderを拡大"><img src="img/model/toaster_r_s.jpg" alt="オーブントースター（Render）" loading="lazy" decoding="async"><span class="mtg">Render</span></button><button type="button" class="mv2 w" data-full="img/model/toaster_w.jpg" data-label="Wireframe" aria-label="TIGER KAK-A100のWireframeを拡大"><img src="img/model/toaster_w_s.jpg" alt="オーブントースター（Wireframe）" loading="lazy" decoding="async"><span class="mtg">Wireframe</span></button><button type="button" class="mv2 ex" data-full="img/model/toaster_r2.jpg" data-label="Detail" aria-label="TIGER KAK-A100のDetailを拡大"><img src="img/model/toaster_r2_s.jpg" alt="オーブントースター（Detail）" loading="lazy" decoding="async"><span class="mtg">Detail</span></button></div><h3><span class="mno">02</span>TIGER KAK-A100</h3><p class="mmeta"><b>制作時間 10H</b>モデリング 6H · テクスチャ 2H · ライティング/レンダリング 2H</p><p class="tl">Maya · V-Ray · Substance Painter</p></article>
-<article class="mcard"><div class="mp2"><button type="button" class="mv2" data-full="img/model/spine_r.jpg" data-label="Render" aria-label="SKELETONのRenderを拡大"><img src="img/model/spine_r_s.jpg" alt="背骨のランプ（Render）" loading="lazy" decoding="async"><span class="mtg">Render</span></button><button type="button" class="mv2 w" data-full="img/model/spine_w.jpg" data-label="Wireframe" aria-label="SKELETONのWireframeを拡大"><img src="img/model/spine_w_s.jpg" alt="背骨のランプ（Wireframe）" loading="lazy" decoding="async"><span class="mtg">Wireframe</span></button></div><h3><span class="mno">03</span>SKELETON</h3><p class="mmeta"><b>制作時間 6H</b>モデリング 4H · テクスチャ 1H · ライティング/レンダリング 1H</p><p class="tl">Maya · V-Ray · Substance Painter</p></article>
-<article class="mcard"><div class="mp2"><button type="button" class="mv2" data-full="img/model/radio_r.jpg" data-label="Render" aria-label="LIFE...のRenderを拡大"><img src="img/model/radio_r_s.jpg" alt="小さな命たち（Render）" loading="lazy" decoding="async"><span class="mtg">Render</span></button><button type="button" class="mv2 w" data-full="img/model/radio_w.jpg" data-label="Wireframe" aria-label="LIFE...のWireframeを拡大"><img src="img/model/radio_w_s.jpg" alt="小さな命たち（Wireframe）" loading="lazy" decoding="async"><span class="mtg">Wireframe</span></button></div><h3><span class="mno">04</span>LIFE...</h3><p class="mmeta"><b>制作時間 7H</b>モデリング 4H · テクスチャ 1H · ライティング/レンダリング 2H</p><p class="tl">Maya · V-Ray · Substance Painter</p></article>
-<article class="mcard"><div class="mp2"><button type="button" class="mv2" data-full="img/model/tray_r.jpg" data-label="Render" aria-label="TEA TIMEのRenderを拡大"><img src="img/model/tray_r_s.jpg" alt="ひと休みの時間（Render）" loading="lazy" decoding="async"><span class="mtg">Render</span></button><button type="button" class="mv2 w" data-full="img/model/tray_w.jpg" data-label="Wireframe" aria-label="TEA TIMEのWireframeを拡大"><img src="img/model/tray_w_s.jpg" alt="ひと休みの時間（Wireframe）" loading="lazy" decoding="async"><span class="mtg">Wireframe</span></button></div><h3><span class="mno">05</span>TEA TIME</h3><p class="mmeta"><b>制作時間 7H</b>モデリング 4H · テクスチャ 1H · ライティング/レンダリング 2H</p><p class="tl">Maya · V-Ray · Substance Painter</p></article>
-<article class="mcard"><div class="mp2"><button type="button" class="mv2" data-full="img/model/sharp_r.jpg" data-label="Render" aria-label="DAHLE 166のRenderを拡大"><img src="img/model/sharp_r_s.jpg" alt="鉛筆削り（Render）" loading="lazy" decoding="async"><span class="mtg">Render</span></button><button type="button" class="mv2 w" data-full="img/model/sharp_w.jpg" data-label="Wireframe" aria-label="DAHLE 166のWireframeを拡大"><img src="img/model/sharp_w_s.jpg" alt="鉛筆削り（Wireframe）" loading="lazy" decoding="async"><span class="mtg">Wireframe</span></button></div><h3><span class="mno">06</span>DAHLE 166</h3><p class="mmeta"><b>制作時間 11H</b>モデリング 6H · テクスチャ 2H · ライティング/レンダリング 3H</p><p class="tl">Maya · V-Ray · Substance Painter</p></article>
+<article class="mcard"><div class="mp2"><button type="button" class="mv3" data-bd-ja="img/bd/drone/breakdown.mp4?v=1208" data-bd-en="img/bd/drone/breakdown_en.mp4?v=1208" data-bd-poster="img/bd/drone/breakdown_s.jpg?v=1204" data-glb="img/model/drone_wire.glb" data-glb-tex="img/model/drone_tex.glb" data-lux="70" data-look="dark" data-start="tex" data-title="BETOLINER-01" aria-label="BETOLINER-01を3D Viewerで見る"><img src="img/model/drone_s.jpg?v=1204b" alt="BETOLINER-01のテクスチャモデル（3D Viewer）" loading="lazy" decoding="async"><video class="mv3v" data-src="img/model/drone_turn.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="mtg">Texture</span><span class="v3go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>3D VIEW</span></button></div><h3><span class="mno">00</span>BETOLINER-01</h3><p class="mmeta">ドラッグで360°回転できる3D Viewer · モデリング・ブレイクダウン動画つき</p><p class="tl">Maya · V-Ray · Substance Painter</p><p class="desc">ドローン「BETOLINER-01」のモデリング工程をまとめたブレイクダウンです。基本の球体からブロックアウト、シールド、アーム・ホイール・ガンのディテール、スムージング、テクスチャリングまでの流れを、各段階のポリゴン数とあわせて紹介しています。Webでもリアルタイムで閲覧できるよう、GLB形式に書き出して最適化しています。このモデルはMatte Painting 01のドローンとしても使用しています。</p></article><article class="mcard"><div class="mp2"><button type="button" class="mv2" data-full="img/model/bus_r.jpg" data-label="Render" aria-label="IN THE BUSのRenderを拡大"><img src="img/model/bus_r_s.jpg" alt="バスの片隅で（Render）" loading="lazy" decoding="async"><span class="mtg">Render</span></button><button type="button" class="mv2 w" data-full="img/model/bus_w.jpg" data-label="Wireframe" aria-label="IN THE BUSのWireframeを拡大"><img src="img/model/bus_w_s.jpg" alt="バスの片隅で（Wireframe）" loading="lazy" decoding="async"><span class="mtg">Wireframe</span></button></div><h3><span class="mno">01</span>IN THE BUS</h3><p class="mmeta"><b>制作時間 19H</b>モデリング 10H · テクスチャ 8H · ライティング/レンダリング 1H</p><p class="tl">Maya · V-Ray · Substance Painter</p><p class="desc">日常の何気ない風景が好きで、バスの車内をモデリングしました。消火器やパイプなど細かな部分の質感まで、生活感が伝わるように仕上げています。</p></article>
+<article class="mcard"><div class="mp2"><button type="button" class="mv2" data-full="img/model/toaster_r.jpg" data-label="Render" aria-label="TIGER KAK-A100のRenderを拡大"><img src="img/model/toaster_r_s.jpg" alt="オーブントースター（Render）" loading="lazy" decoding="async"><span class="mtg">Render</span></button><button type="button" class="mv2 w" data-full="img/model/toaster_w.jpg" data-label="Wireframe" aria-label="TIGER KAK-A100のWireframeを拡大"><img src="img/model/toaster_w_s.jpg" alt="オーブントースター（Wireframe）" loading="lazy" decoding="async"><span class="mtg">Wireframe</span></button><button type="button" class="mv2 ex" data-full="img/model/toaster_r2.jpg" data-label="Detail" aria-label="TIGER KAK-A100のDetailを拡大"><img src="img/model/toaster_r2_s.jpg" alt="オーブントースター（Detail）" loading="lazy" decoding="async"><span class="mtg">Detail</span></button></div><h3><span class="mno">02</span>TIGER KAK-A100</h3><p class="mmeta"><b>制作時間 10H</b>モデリング 6H · テクスチャ 2H · ライティング/レンダリング 2H</p><p class="tl">Maya · V-Ray · Substance Painter</p><p class="desc">毎朝トーストを焼いてくれるオーブントースターです。金属や樹脂など、素材ごとの質感の違いを意識して制作しました。</p></article>
+<article class="mcard"><div class="mp2"><button type="button" class="mv2" data-full="img/model/spine_r.jpg" data-label="Render" aria-label="SKELETONのRenderを拡大"><img src="img/model/spine_r_s.jpg" alt="背骨のランプ（Render）" loading="lazy" decoding="async"><span class="mtg">Render</span></button><button type="button" class="mv2 w" data-full="img/model/spine_w.jpg" data-label="Wireframe" aria-label="SKELETONのWireframeを拡大"><img src="img/model/spine_w_s.jpg" alt="背骨のランプ（Wireframe）" loading="lazy" decoding="async"><span class="mtg">Wireframe</span></button></div><h3><span class="mno">03</span>SKELETON</h3><p class="mmeta"><b>制作時間 6H</b>モデリング 4H · テクスチャ 1H · ライティング/レンダリング 1H</p><p class="tl">Maya · V-Ray · Substance Painter</p><p class="desc">一度は骨を作ってみたいと思い、背骨をモチーフにしたランプを制作しました。骨のかたちと光の組み合わせを楽しんでいます。</p></article>
+<article class="mcard"><div class="mp2"><button type="button" class="mv2" data-full="img/model/radio_r.jpg" data-label="Render" aria-label="LIFE...のRenderを拡大"><img src="img/model/radio_r_s.jpg" alt="小さな命たち（Render）" loading="lazy" decoding="async"><span class="mtg">Render</span></button><button type="button" class="mv2 w" data-full="img/model/radio_w.jpg" data-label="Wireframe" aria-label="LIFE...のWireframeを拡大"><img src="img/model/radio_w_s.jpg" alt="小さな命たち（Wireframe）" loading="lazy" decoding="async"><span class="mtg">Wireframe</span></button></div><h3><span class="mno">04</span>LIFE...</h3><p class="mmeta"><b>制作時間 7H</b>モデリング 4H · テクスチャ 1H · ライティング/レンダリング 2H</p><p class="tl">Maya · V-Ray · Substance Painter</p><p class="desc">一生懸命に生きる小さなアリたちをテーマにした作品です。古いラジオのまわりに、小さな命の営みを表現しました。</p></article>
+<article class="mcard"><div class="mp2"><button type="button" class="mv2" data-full="img/model/tray_r.jpg" data-label="Render" aria-label="TEA TIMEのRenderを拡大"><img src="img/model/tray_r_s.jpg" alt="ひと休みの時間（Render）" loading="lazy" decoding="async"><span class="mtg">Render</span></button><button type="button" class="mv2 w" data-full="img/model/tray_w.jpg" data-label="Wireframe" aria-label="TEA TIMEのWireframeを拡大"><img src="img/model/tray_w_s.jpg" alt="ひと休みの時間（Wireframe）" loading="lazy" decoding="async"><span class="mtg">Wireframe</span></button></div><h3><span class="mno">05</span>TEA TIME</h3><p class="mmeta"><b>制作時間 7H</b>モデリング 4H · テクスチャ 1H · ライティング/レンダリング 2H</p><p class="tl">Maya · V-Ray · Substance Painter</p><p class="desc">透明なシェーダーと、それに対する光の反応を学びたくて制作しました。ガラスの屈折や映り込みを意識しています。</p></article>
+<article class="mcard"><div class="mp2"><button type="button" class="mv2" data-full="img/model/sharp_r.jpg" data-label="Render" aria-label="DAHLE 166のRenderを拡大"><img src="img/model/sharp_r_s.jpg" alt="鉛筆削り（Render）" loading="lazy" decoding="async"><span class="mtg">Render</span></button><button type="button" class="mv2 w" data-full="img/model/sharp_w.jpg" data-label="Wireframe" aria-label="DAHLE 166のWireframeを拡大"><img src="img/model/sharp_w_s.jpg" alt="鉛筆削り（Wireframe）" loading="lazy" decoding="async"><span class="mtg">Wireframe</span></button></div><h3><span class="mno">06</span>DAHLE 166</h3><p class="mmeta"><b>制作時間 11H</b>モデリング 6H · テクスチャ 2H · ライティング/レンダリング 3H</p><p class="tl">Maya · V-Ray · Substance Painter</p><p class="desc">鉛筆削りのアナログな雰囲気が好きで制作しました。ハンドルや刃の機構など、細部のかたちにこだわっています。</p></article>
 </div>
 </section>
 
@@ -868,7 +869,8 @@ t.forEach(function(b,i){b.addEventListener('click',function(){show(i)});});});
 (function(){var dlg=document.getElementById('dlg'),body=document.getElementById('dlgb');if(!dlg||!body)return;
 document.querySelectorAll('.mcard').forEach(function(card){var bs=[].slice.call(card.querySelectorAll('.mv2'));
 bs.forEach(function(b,i0){b.addEventListener('click',function(){var cur=0;
-function arrow(c,x,l,d){var a=document.createElement('button');a.type='button';a.className='pn '+c;a.textContent=x;a.setAttribute('aria-label',l);a.addEventListener('click',function(){show(cur+d)});return a;}
+function go(d){var cs=[].slice.call(document.querySelectorAll('.mcard')).filter(function(c){return c.querySelector('.mv2')});var k=cs.indexOf(card),n=cs[(k+d+cs.length)%cs.length];if(n)n.querySelector('.mv2').click();}
+function arrow(c,x,l,d){var a=document.createElement('button');a.type='button';a.className='pn '+c;a.textContent=x;a.setAttribute('aria-label',l);a.addEventListener('click',function(e){e.stopPropagation();go(d)});return a;}
 var h=document.createElement('h3');h.textContent=[].filter.call(card.querySelector('h3').childNodes,function(n){return n.nodeType===3}).map(function(n){return n.textContent}).join('').trim();h.style.margin='0 0 10px';
 var big=document.createElement('div');big.className='big md';var im=new Image();big.appendChild(im);
 big.appendChild(arrow('pv','\u2039','前へ',-1));big.appendChild(arrow('nx','\u203a','次へ',1));
@@ -876,7 +878,7 @@ var tabs=document.createElement('div');tabs.className='mtabs2';
 bs.forEach(function(x,k){var t=document.createElement('button');t.type='button';t.textContent=x.dataset.label;t.addEventListener('click',function(){show(k)});tabs.appendChild(t);});
 function show(i){cur=(i+bs.length)%bs.length;var k0=cur,th=bs[cur].querySelector('img'),r=(th.naturalWidth&&th.naturalHeight)?th.naturalWidth/th.naturalHeight:4/3;im.style.aspectRatio=r;im.style.width='min(100%, calc(74vh * '+r+'))';im.style.height='auto';im.src=th.currentSrc||th.src;im.classList.add('lo');im.alt=th.alt;var f=new Image();f.onload=function(){if(cur!==k0)return;im.src=f.src;im.classList.remove('lo');};f.src=bs[cur].dataset.full;[].forEach.call(tabs.children,function(t,k){t.setAttribute('aria-pressed',k===cur?'true':'false')});}
 body.innerHTML='';body.appendChild(h);body.appendChild(big);body.appendChild(tabs);show(i0);if(!dlg.open)dlg.showModal();
-dlg.onkeydown=function(e){if(!body.contains(big))return;if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);};});});});
+dlg.onkeydown=function(e){if(!body.contains(big))return;if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1);};});});});
 })();
 </script>
 <script>
@@ -1292,7 +1294,7 @@ html.dedit .desc:hover{box-shadow:0 0 0 1px rgba(201,162,39,.5)}
 <!--SIDE-START-->
 <style>
 .sidep{--m:calc((100vw - 1244px)/2);--w:min(230px,calc(var(--m) - 72px));position:fixed;top:50%;z-index:30;width:var(--w);transform:translateY(-46%);opacity:0;pointer-events:none;transition:opacity .45s,transform .45s;font-family:"Zen Kaku Gothic New","Outfit",sans-serif;color:var(--fg)}
-.sidep.on{opacity:1;transform:translateY(-50%);pointer-events:auto}
+.sidep{transition-duration:.2s}.sidep.on{opacity:1;transform:translateY(-50%);pointer-events:auto;transition-duration:.45s;transition-delay:.2s}
 .sidep.l{left:calc(var(--m)/2 - var(--w)/2);border-left:1px solid #1e2321;padding:4px 0 4px 16px}
 .sidep.r{right:calc(var(--m)/2 - var(--w)/2)}
 .sidep .ey{font:500 11px "Outfit",sans-serif;letter-spacing:.2em;color:var(--fg);margin:0 0 12px}
@@ -1308,14 +1310,14 @@ html.dedit .desc:hover{box-shadow:0 0 0 1px rgba(201,162,39,.5)}
 @media (max-width:1799px){.sidep{display:none}}
 .procin{margin:2px 0 22px;max-width:100%}
 .procin .ey{font:500 11px "Outfit",sans-serif;letter-spacing:.2em;color:var(--fg);margin:0 0 10px}
-.procin ol{list-style:none;margin:0;padding:18px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;counter-reset:n;position:relative}
+.procin ol{list-style:none;margin:0;padding:18px 0 0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:0;counter-reset:n;position:relative}
 .procin ol::before{content:"";position:absolute;left:0;right:0;top:4px;height:1px;background:#cfd3d1}
 .procin li{counter-increment:n;position:relative;padding:0 16px 0 0;font-size:13px;line-height:1.6;min-width:0}
 .procin li::after{content:"";position:absolute;left:0;top:-18px;width:9px;height:9px;border-radius:50%;background:#1e2321;box-shadow:0 0 0 3px var(--bg,#f6f7f6)}
 .procin li b{display:block;font:500 11px "Outfit",sans-serif;letter-spacing:.1em;margin-bottom:3px}
 .procin li b::before{content:counter(n,decimal-leading-zero) "  ";color:#8a918e}
 @media (min-width:1800px){.procin{display:none}}
-@media (max-width:900px){.procin ol{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}.procin ol::before{display:none}.procin li{padding-top:14px;border-top:1px solid #cfd3d1}.procin li::after{top:-5px}}
+@media (max-width:900px){.procin ol{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}.procin ol::before{display:none}.procin li{padding-top:14px;border-top:1px solid #cfd3d1}.procin li::after{top:-5px}}
 @media (max-width:520px){.procin ol{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.sidep{transition:none}}
 </style>
@@ -1323,9 +1325,25 @@ html.dedit .desc:hover{box-shadow:0 0 0 1px rgba(201,162,39,.5)}
 (function(){
 /* side notes per work — add an entry to show panels for that work (wide screens only) */
 var SIDE={
- 'Matte Painting 01':{jp:'マットペイント 01',tools:'Nuke · Maya · Higgsfield',time:'2ヶ月',steps:'7工程（BG Plate → Final）',notes:[
+ 'Matte Painting 01':{jp:'マットペイント 01',tools:'Nuke · Maya · Whik Studio',time:'1ヶ月',steps:'7工程（Plate → Final）',notes:[
+  ['SHOOT','背景となる実写素材を自分で撮影'],
+  ['PORTAL','実写プレートにポータルのエフェクトを追加'],
+  ['MODELING / ANIMATING','Mayaでドローンをモデリングし、カメラに合わせてアニメーションを付ける'],
+  ['RENDER','AOVパスに分けてレンダリング'],
+  ['COMP','Nukeでカラーマッチし、銃撃エフェクト・グリッチ・グレインで仕上げ']]},
+ 'Removal':{jp:'リムーバル',tools:'Nuke · Photoshop',time:'1週間',steps:'Final',notes:[
+  ['TRACK','カメラの動きをトラッキング'],
+  ['CLEAN','Photoshopでクリーンプレートを作成'],
+  ['PATCH','トラッキングに合わせて人物部分をクリーンプレートで置き換え'],
+  ['CHECK','パースや光の変化になじむよう、フレームごとに確認・調整']]},
+ 'Rotoscoping':{jp:'ロトスコープ',tools:'Nuke',time:'1ヶ月',steps:'Final',notes:[
+  ['SHAPE','人物を部位ごとのシェイプに分けて設計'],
+  ['ANIMATE','動きに合わせて一コマずつキーを調整'],
+  ['EDGE','髪や手先など細かい輪郭を調整'],
+  ['BLUR','モーションブラー部分のエッジを自然になじませる']]},
+ 'Matte Painting 02':{jp:'マットペイント 02',tools:'Nuke · Maya · Higgsfield',time:'2ヶ月',steps:'7工程（BG Plate → Final）',notes:[
   ['MODEL','Mayaで街並みをモデリングし、カメラアニメーションを付けてプレイブラストを出力'],
-  ['GENERATE','プレイブラストをもとに、Higgsfieldで実写風の背景プレートを生成'],
+  ['GENERATE','プレイブラストをもとに、HiggsfieldのSeedanceで実写風の背景プレートを生成'],
   ['KEY','グリーンバック素材からキーイングでアルファを抽出'],
   ['COMP','背景と人物を別々にグレーディングし、影・グレイン・フォグで画面になじませる']]}
 };
@@ -1340,9 +1358,14 @@ arts.forEach(function(a,i){var h=a.querySelector('h3');if(!h)return;var name=h.c
  var inl=document.createElement('div');inl.className='procin';inl.setAttribute('aria-hidden','false');
  inl.innerHTML='<p class="ey">PROCESS</p><ol>'+d.notes.map(function(n){return '<li><b>'+esc(n[0])+'</b>'+esc(n[1])+'</li>'}).join('')+'</ol>';
  var anchor=a.querySelector('.desc')||a.querySelector('.meta');if(anchor)anchor.insertAdjacentElement('afterend',inl);});
-if(!pairs.length||!('IntersectionObserver' in window))return;
-var io=new IntersectionObserver(function(es){es.forEach(function(x){pairs.forEach(function(p){if(p[0]===x.target){p[1].classList.toggle('on',x.isIntersecting);p[2].classList.toggle('on',x.isIntersecting);}})})},{rootMargin:'-35% 0px -35% 0px'});
-pairs.forEach(function(p){io.observe(p[0])});
+if(!pairs.length)return;
+/* 한 번에 하나만: 화면 가운데에 걸친 작품의 패널만 표시 */
+var cur=null,raf=0;
+function pick(){raf=0;var mid=innerHeight*.45,best=null;
+ pairs.forEach(function(p){var r=p[0].getBoundingClientRect();if(r.top<mid&&r.bottom>mid)best=p;});
+ if(best===cur)return;if(cur){cur[1].classList.remove('on');cur[2].classList.remove('on');}cur=best;if(cur){cur[1].classList.add('on');cur[2].classList.add('on');}}
+function req(){if(!raf)raf=requestAnimationFrame(pick);}
+addEventListener('scroll',req,{passive:true});addEventListener('resize',req);pick();
 })();
 </script>
 <!--SIDE-END-->
@@ -1386,13 +1409,22 @@ var JP=/[぀-ヿ一-鿿！-～]/;
 var D={
 'LEE HAN · イ・ハン':'LEE HAN',
 'ページの先頭へ':'Back to top','TOPへ':'Back to top','ページの最後へ':'Go to bottom','最後へ':'Go to bottom','ドラッグしてスクロール':'Drag to scroll','LEE HAN トップへ':'LEE HAN – Home',
-'荒廃した市街地を歩く兵士のショットです。Mayaで街並みをモデリングしてカメラアニメーションを付け、そのプレイブラストをもとにHiggsfieldで実写風の背景プレートを生成。グリーンバック素材はキーイングでアルファを抽出し、背景と人物それぞれのグレーディング、影とグレイン、フォグを重ねて、ひとつの画になじませました。':'A shot of a soldier walking through a ruined city. I modeled the streets in Maya, added a camera animation, and used the playblast as the base for a photorealistic background plate generated in Higgsfield. I pulled an alpha from the green-screen footage by keying, graded the background and the character separately, and layered shadows, grain and fog to bring everything together into a single image.',
-'Matte Painting 01 BG Plate（Mayaで制作した背景モデリングとHiggsfieldで生成した背景プレートの比較）':'Matte Painting 01 BG Plate (background modeled in Maya vs. background plate generated in Higgsfield)',
-'Matte Painting 01 Alpha Matte（グリーンバック素材とキーイングで抽出したアルファマット）':'Matte Painting 01 Alpha Matte (green-screen footage and the alpha matte pulled by keying)',
-'Matte Painting 01 BG Grade（背景グレーディング）':'Matte Painting 01 BG Grade (background grading)',
-'Matte Painting 01 Char Grade（人物グレーディング）':'Matte Painting 01 Char Grade (character grading)',
-'Matte Painting 01 Shadow & Grain（影・グレイン）':'Matte Painting 01 Shadow & Grain',
-'Matte Painting 01 Atmosphere（フォグ）':'Matte Painting 01 Atmosphere (fog)',
+'ドローンが現れる実写ショットです。背景は自分で撮影した実写素材を使用。プレートにポータルのエフェクトを加え、Mayaでモデリングしたドローン「BETOLINER-01」にカメラに合わせたアニメーションを付けました。AOVパスに分けてレンダリングし、Nukeでプレートとのカラーマッチ、銃撃エフェクトとグリッチ、グレインを重ねて仕上げました。':'A live-action shot in which a drone emerges, using background footage I shot myself. I added a portal effect to the plate, then modeled the BETOLINER-01 drone in Maya and animated it to match the camera, rendering it in separate AOV passes. In Nuke I matched it to the plate, then finished with gunfire FX, a glitch effect and grain.',
+'実写映像から不要な人物を消すリムーバル作業です。トラッキングとクリーンプレートを使い、背景のパースや光の変化になじむよう、フレームごとに確認しながら仕上げました。':'A removal job that erases an unwanted person from live-action footage. Using tracking and clean plates, I checked it frame by frame so the fill stays true to the background perspective and changing light.',
+'動く人物をNukeのRotoで一コマずつ切り抜いたロトスコープ作業です。髪や手先などの細かい輪郭やモーションブラーの部分まで、エッジが自然に見えるよう調整しました。':'Rotoscoping a moving person frame by frame with Nuke\'s Roto tools. I refined fine edges such as hair and fingers, including motion-blurred areas, so the matte holds up naturally.',
+'日常の何気ない風景が好きで、バスの車内をモデリングしました。消火器やパイプなど細かな部分の質感まで、生活感が伝わるように仕上げています。':'I love ordinary everyday scenes, so I modeled the inside of a bus, texturing small details like the fire extinguisher and pipes to give it a lived-in feel.',
+'毎朝トーストを焼いてくれるオーブントースターです。金属や樹脂など、素材ごとの質感の違いを意識して制作しました。':'The oven toaster that makes my morning toast. I focused on how each material, such as metal and plastic, looks different.',
+'一度は骨を作ってみたいと思い、背骨をモチーフにしたランプを制作しました。骨のかたちと光の組み合わせを楽しんでいます。':'I had always wanted to model bones, so I made a lamp shaped like a spine, playing with bone forms and light.',
+'一生懸命に生きる小さなアリたちをテーマにした作品です。古いラジオのまわりに、小さな命の営みを表現しました。':'A piece about hardworking little ants, showing their small lives around an old radio.',
+'透明なシェーダーと、それに対する光の反応を学びたくて制作しました。ガラスの屈折や映り込みを意識しています。':'Made to learn how transparent shaders work and how light reacts to them, with attention to refraction and reflections in the glass.',
+'鉛筆削りのアナログな雰囲気が好きで制作しました。ハンドルや刃の機構など、細部のかたちにこだわっています。':'I love the analog feel of a pencil sharpener, so I modeled one, paying close attention to details like the crank and blade mechanism.',
+'荒廃した市街地を歩く兵士のショットです。Mayaで街並みをモデリングしてカメラアニメーションを付け、そのプレイブラストをもとにHiggsfieldのSeedanceで実写風の背景プレートを生成。グリーンバック素材はキーイングでアルファを抽出し、背景と人物それぞれのグレーディング、影とグレイン、フォグを重ねて、ひとつの画になじませました。':'A shot of a soldier walking through a ruined city. I modeled the streets in Maya, added a camera animation, and used the playblast as the base for a photorealistic background plate generated with Seedance on Higgsfield. I pulled an alpha from the green-screen footage by keying, graded the background and the character separately, and layered shadows, grain and fog to bring everything together into a single image.',
+'Matte Painting 02 BG Plate（Mayaで制作した背景モデリングとHiggsfieldで生成した背景プレートの比較）':'Matte Painting 02 BG Plate (background modeled in Maya vs. background plate generated in Higgsfield)',
+'Matte Painting 02 Alpha Matte（グリーンバック素材とキーイングで抽出したアルファマット）':'Matte Painting 02 Alpha Matte (green-screen footage and the alpha matte pulled by keying)',
+'Matte Painting 02 BG Grade（背景グレーディング）':'Matte Painting 02 BG Grade (background grading)',
+'Matte Painting 02 Char Grade（人物グレーディング）':'Matte Painting 02 Char Grade (character grading)',
+'Matte Painting 02 Shadow & Grain（影・グレイン）':'Matte Painting 02 Shadow & Grain',
+'Matte Painting 02 Atmosphere（フォグ）':'Matte Painting 02 Atmosphere (fog)',
 '卒業制作':'Graduation Film',
 '作品名：What Are You':'Title: What Are You','作品名：とびだせ！クッキーくん':'Title: とびだせ！クッキーくん',
 '2名制作 · 担当：':'Team of 2 · My role:',
@@ -1438,12 +1470,26 @@ var D={
 'クリックで拡大':'Click to zoom','ドラッグで移動・クリックで戻る':'Drag to pan · click to reset',
 'ショーリール公開準備中':'Showreel coming soon',
 'モデルを読み込み中…':'Loading model…','ドラッグで回転 · ホイールで拡大 · 右ドラッグで移動':'Drag to rotate · scroll to zoom · right-drag to pan',
-'ビューア操作':'Viewer controls','表示モード':'Display mode','ワイヤー':'Wire','テクスチャ':'Texture','自動回転':'Auto-rotate','視点リセット':'Reset view','ドローン「BETOLINER-01」のモデリング工程をまとめたブレイクダウンです。基本の球体からブロックアウト、シールド、アーム・ホイール・ガンのディテール、スムージング、テクスチャリングまでの流れを、各段階のポリゴン数とあわせて紹介しています。Webでもリアルタイムで閲覧できるよう、GLB形式に書き出して最適化しています。':'A modeling breakdown of the BETOLINER-01 drone, from a basic sphere through the blockout, shields, arm, wheel and gun details, smoothing and texturing, with the poly count shown at each stage. The model was exported to GLB and optimized so it can be viewed in real time on the web.','BETOLINER-01 モデリング・ブレイクダウン動画':'BETOLINER-01 modeling breakdown video','モデリング・ブレイクダウン':'Modeling breakdown','再生':'Play','一時停止':'Pause','再生 (Space)':'Play (Space)','一時停止 (Space)':'Pause (Space)','明るく表示':'Bright view',
+'ビューア操作':'Viewer controls','表示モード':'Display mode','ワイヤー':'Wire','テクスチャ':'Texture','自動回転':'Auto-rotate','視点リセット':'Reset view','ドローン「BETOLINER-01」のモデリング工程をまとめたブレイクダウンです。基本の球体からブロックアウト、シールド、アーム・ホイール・ガンのディテール、スムージング、テクスチャリングまでの流れを、各段階のポリゴン数とあわせて紹介しています。Webでもリアルタイムで閲覧できるよう、GLB形式に書き出して最適化しています。このモデルはMatte Painting 01のドローンとしても使用しています。':'A modeling breakdown of the BETOLINER-01 drone, from a basic sphere through the blockout, shields, arm, wheel and gun details, smoothing and texturing, with the poly count shown at each stage. The model was exported to GLB and optimized so it can be viewed in real time on the web. The same model also appears as the drone in Matte Painting 01.','BETOLINER-01 モデリング・ブレイクダウン動画':'BETOLINER-01 modeling breakdown video','モデリング・ブレイクダウン':'Modeling breakdown','再生':'Play','一時停止':'Pause','再生 (Space)':'Play (Space)','一時停止 (Space)':'Pause (Space)','明るく表示':'Bright view',
 'テクスチャを読み込み中…':'Loading textures…','読み込めませんでした':'Couldn’t load','テクスチャは準備中です':'Textures coming soon','ビューアを読み込めませんでした':'Couldn’t load the viewer',
 'ドラッグで比較':'Drag to compare',
+'7工程（Plate → Final）':'7 steps (Plate → Final)',
+'実写プレートにポータルのエフェクトを追加':'Added a portal effect to the live-action plate',
+'背景となる実写素材を自分で撮影':'Shot the live-action background footage myself',
+'Mayaでドローンをモデリングし、カメラに合わせてアニメーションを付ける':'Modeled the drone in Maya and animated it to match the camera',
+'AOVパスに分けてレンダリング':'Rendered in separate AOV passes',
+'Nukeでカラーマッチし、銃撃エフェクト・グリッチ・グレインで仕上げ':'Color-matched in Nuke, then finished with gunfire FX, glitch and grain',
+'カメラの動きをトラッキング':'Tracked the camera movement',
+'Photoshopでクリーンプレートを作成':'Built a clean plate in Photoshop',
+'トラッキングに合わせて人物部分をクリーンプレートで置き換え':'Replaced the person with the clean plate, following the track',
+'パースや光の変化になじむよう、フレームごとに確認・調整':'Checked and adjusted frame by frame to match perspective and changing light',
+'人物を部位ごとのシェイプに分けて設計':'Broke the person into separate shapes per body part',
+'動きに合わせて一コマずつキーを調整':'Keyed each shape frame by frame to follow the motion',
+'髪や手先など細かい輪郭を調整':'Refined fine edges such as hair and fingers',
+'モーションブラー部分のエッジを自然になじませる':'Softened edges in motion-blurred areas so they look natural',
 '7工程（BG Plate → Final）':'7 steps (BG Plate → Final)',
 'Mayaで街並みをモデリングし、カメラアニメーションを付けてプレイブラストを出力':'Modeled the streets in Maya, added a camera animation and exported a playblast',
-'プレイブラストをもとに、Higgsfieldで実写風の背景プレートを生成':'Generated a photorealistic background plate in Higgsfield from the playblast',
+'プレイブラストをもとに、HiggsfieldのSeedanceで実写風の背景プレートを生成':'Generated a photorealistic background plate with Seedance on Higgsfield from the playblast',
 'グリーンバック素材からキーイングでアルファを抽出':'Pulled an alpha from the green-screen footage by keying',
 '背景と人物を別々にグレーディングし、影・グレイン・フォグで画面になじませる':'Graded the background and character separately, then blended them with shadows, grain and fog'
 };
@@ -1807,7 +1853,8 @@ setTimeout(function(){measure();},1500);
 /* 명함 이름 */
 html body .mc .mc-name b{font-family:"Lilita One","Outfit",sans-serif!important;font-weight:400!important;letter-spacing:.03em!important}
 /* 메뉴 돋보기 */
-header nav{padding-top:14px;padding-bottom:10px;margin-top:-14px;margin-bottom:-10px}
+header nav{padding-top:14px;padding-bottom:10px;margin-top:-14px;margin-bottom:-10px;padding-left:16px;padding-right:26px;margin-left:-16px;margin-right:-26px}
+footer#contact{min-height:calc(100svh - 28px);box-sizing:border-box;display:flex;flex-direction:column}footer#contact>.wrap{flex:1;justify-content:center}
 nav a .nc{display:inline-block;transform-origin:50% 88%;will-change:transform}
 html body nav a .nc{font-family:"Lilita One","Outfit",sans-serif!important;font-weight:400!important}html body h1.v .tc{font-family:"Montserrat","Noto Sans JP",sans-serif!important;font-weight:600!important}html body h1.v .ln,html body h1.v.trg .ln{-webkit-mask:none!important;mask:none!important}html body h1.v .ln::before{display:none!important}nav.nl a::before{display:none!important}nav.nl a .nn{font-size:.72em;font-weight:400;letter-spacing:.04em;margin-right:6px;opacity:.6;position:relative;top:-.08em}nav a.nhide .nc{color:transparent!important}
 </style>
@@ -1867,7 +1914,7 @@ html body .hero-t.hbg-on h1.v .ln,html body .hero-t.hbg-on h1.v .tc{color:#fff!i
 /* 첫 화면 헤더: 최신 합성 영상을 배경으로 깔고 제목을 위에 얹음 */
 .hero-t.hbg-on{position:relative;isolation:isolate;width:100vw;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw);margin-top:calc(-1 * clamp(28px,4vh,40px));box-sizing:border-box;min-height:clamp(380px,64vh,720px);display:flex;flex-direction:column;justify-content:flex-end;padding:0 calc(50vw - 50%) clamp(40px,7vh,72px);overflow:hidden;background:#0b0d0c}
 .hbg{position:absolute;inset:0;z-index:-2;overflow:hidden}
-.hbg video,.hbg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.05);filter:saturate(.72) contrast(1.06) brightness(.78)}
+.hbg video,.hbg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;filter:saturate(.72) contrast(1.06) brightness(.78)}
 .hbg::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(8,10,10,.82) 0,rgba(8,10,10,.35) 42%,rgba(8,10,10,.12) 70%,rgba(8,10,10,.38) 100%),radial-gradient(120% 90% at 70% 40%,transparent 40%,rgba(0,0,0,.45) 100%)}
 .hero-t.hbg-on h1.v{color:#f3f5f4;position:relative}
 .hero-t.hbg-on h1.v .ln{color:#f3f5f4}
@@ -1887,10 +1934,163 @@ if(!RM){var v=document.createElement('video');v.muted=true;v.loop=true;v.playsIn
  var go=function(){var p=v.play();if(p&&p.catch)p.catch(function(){});};
  if('IntersectionObserver' in window)new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)go();else v.pause();});},{threshold:.05}).observe(bg);else go();}
 box.insertBefore(bg,box.firstChild);box.classList.add('hbg-on');
-var nm=document.createElement('p');nm.className='hname';nm.innerHTML='<span>LEE HAN</span><span class="hn-jp">イハン</span><span class="hn-r">COMPOSITING · VFX</span>';h.insertAdjacentElement('afterend',nm);
+var nm=document.createElement('p');nm.className='hname';nm.innerHTML='<span>LEE HAN</span><span class="hn-r">COMPOSITING · VFX</span>';h.insertAdjacentElement('afterend',nm);
 window.dispatchEvent(new Event('resize'));
 })();
 </script>
 <!--HEROPV-END-->
+<!--DARK-START-->
+<style>
+/* 다크 테마: 메뉴 옆 해·달 버튼으로 전환 */
+.thm{flex-shrink:0;display:inline-grid;place-items:center;width:30px;height:30px;margin-left:8px;padding:0;border:0;border-radius:50%;background:none;color:var(--mute);cursor:pointer;transition:color .2s,background .2s}
+.thm:hover{color:var(--fg);background:color-mix(in srgb,var(--fg) 8%,transparent)}
+.thm:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.thm svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.thm .i-sun{display:none}html.dk .thm .i-sun{display:block}html.dk .thm .i-moon{display:none}
+@media(max-width:639px){.thm{margin-left:4px;width:26px;height:26px}}
+html.dk:root,html.dk:root[data-theme]{--bg:#0f1211!important;--fg:#e6ebe8!important;--mute:#a3ada9!important;--line:#262c2a!important;--panel:#161a19!important;--accent:#8fd3b6!important;color-scheme:dark}
+html.dk,html.dk body{background:#0f1211!important;color:#e6ebe8}
+html.dk header{background:rgba(15,18,17,.94)!important;border-bottom-color:#262c2a!important}
+html.dk body nav a{color:#e6ebe8!important}html.dk body nav a.on,html.dk body nav a:hover{color:#ff4a3a!important}
+html.dk #home,html.dk h2 .hl{color:#f3f5f4!important}
+html.dk main p.desc,html.dk main p.lead{color:#c9d0cd!important}
+html.dk .jp,html.dk .bdj,html.dk .abj{color:#9aa4a0!important}
+html.dk section>h2::after,html.dk .top .shd::after{background:linear-gradient(90deg,#e6ebe8,rgba(230,235,232,0))!important}
+html.dk .mc{background:#171b1a!important;color:#e6ebe8!important;border-color:#2a302e!important}
+html.dk .mc .mc-name b{color:#f3f5f4!important}html.dk .mc .mc-row{color:#e6ebe8!important}html.dk .mc .mc-k{color:#c9d0cd!important}html.dk .mc .mc-name span{color:#a3ada9!important}html.dk .mc .mc-role{color:#8fd3b6!important}
+html.dk .totop{background:#171b1a!important;color:#e6ebe8!important;border-color:#2a302e!important}
+html.dk .draw button,html.dk .chb{background:#e9ecea!important}
+html.dk .lng span.on{background:rgba(255,255,255,.1)!important}
+html.dk .meta .mi::before{background:#a3ada9!important}
+html.dk .cz-d{background:#e6ebe8!important;box-shadow:0 0 0 1.5px rgba(0,0,0,.5)!important}html.dk.cz-hov .cz-d{background:#e6ebe8!important}
+html.dk .rp i{border-color:rgba(230,235,232,.55)!important}html.dk .rp b{background:#e6ebe8!important}
+html.dk .npop svg{stroke:#e6ebe8!important}html.dk .npop i.d{background:#e6ebe8}html.dk .npop i.o{border-color:#e6ebe8}
+html.dk .tools li{border-top-color:#262c2a!important}
+html.dk .edu li{border-bottom-color:#262c2a!important}
+html.dk .mcard .mmeta b,html.dk .draw .di figcaption b{color:#e6ebe8}
+html.dk .mv2{background:#1a1f1d}
+html.dk .v3s:not(.v3dark){background:radial-gradient(circle at 50% 52%,rgba(255,255,255,.9),rgba(255,255,255,0) 60%),linear-gradient(#f6f7f6,#d9e0dc)}
+html.dk .v3rail button{background:#171b1a;color:#e6ebe8;border-color:#2a302e}
+html.dk .abg h3,html.dk .edu .ey,html.dk .mc .mc-role,html.dk .work .award,html.dk footer a:not(.mc-row),html.dk .rcard i,html.dk .ttl{color:#fff!important;text-shadow:0 0 2px rgba(255,255,255,.9),0 0 8px rgba(40,190,255,.85),0 0 18px rgba(40,190,255,.45)}
+html.dk #prog{background:#fff!important;box-shadow:0 0 4px #fff,0 0 10px rgba(40,190,255,.95),0 0 20px rgba(40,190,255,.5)}
+html.dk #vprog{background:#fff!important;box-shadow:0 0 4px #fff,0 0 10px rgba(40,190,255,.95)}
+html.dk .mc .mc-name::after{background:#fff!important;box-shadow:0 0 4px #fff,0 0 10px rgba(40,190,255,.9)}html.dk .v3rail button[aria-pressed="true"]{background:#e6ebe8;color:#1e2321}
+html.dk.thm-anim,html.dk.thm-anim *,html.thm-anim,html.thm-anim *{transition:background-color .45s ease,color .45s ease,border-color .45s ease!important}
+</style>
+<script>
+(function(){var H=document.documentElement;try{if(localStorage.getItem('lh-theme')==='dark')H.classList.add('dk');}catch(e){}
+function mk(){var hw=document.querySelector('header .wrap');if(!hw||hw.querySelector('.thm'))return;
+ var b=document.createElement('button');b.type='button';b.className='thm';
+ b.innerHTML='<svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>';
+ function lab(){var d=H.classList.contains('dk');b.setAttribute('aria-label',d?'Light mode':'Dark mode');b.title=d?'Light mode':'Dark mode';b.setAttribute('aria-pressed',d);}
+ b.addEventListener('click',function(){H.classList.add('thm-anim');var d=!H.classList.contains('dk');H.classList.toggle('dk',d);try{localStorage.setItem('lh-theme',d?'dark':'light')}catch(e){}lab();setTimeout(function(){H.classList.remove('thm-anim')},500);});
+ var lng=hw.querySelector('.lng');if(lng)lng.insertAdjacentElement('afterend',b);else hw.appendChild(b);lab();}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(mk,0)});else setTimeout(mk,0);
+})();
+</script>
+<!--DARK-END-->
+<!--DRAWJ-START-->
+<style>
+/* 데생: 줄마다 높이를 맞추고 그림 비율대로 폭을 나눠 크기를 통일 */
+.draw.jz{display:flex!important;flex-wrap:wrap;gap:30px 16px!important;justify-content:center}
+.draw.jz .di:not(.big1){min-width:0;margin:0}
+html body .draw.jz .di:not(.big1) button{aspect-ratio:var(--ar,1.33)!important;padding:0!important;height:auto!important;background:#fff!important}
+html body .draw.jz .di:not(.big1) button img{inset:0!important;width:100%!important;height:100%!important;object-fit:contain}
+html.dk .draw.jz .di button,html.dk .draw .di.big1 button{background:#fff!important}
+html.dk .abg h3 .abj{text-shadow:none!important;font-weight:500!important;color:#c9d0cd!important;letter-spacing:.06em!important}
+.draw.jz .rbrk{flex-basis:100%;height:0;margin:-15px 0}
+
+</style>
+<script>
+(function(){var d=document.querySelector('#drawing .draw');if(!d)return;d.classList.add('jz');
+var fs=[].slice.call(d.querySelectorAll('figure.di:not(.big1)'));
+var AR=fs.map(function(){return 1.33});
+function layout(){var W=d.clientWidth,G=16;if(!W)return;var n=fs.length,T=Math.max(190,Math.min(320,W*.27));
+ function H(a,b){var s=0;for(var k=a;k<b;k++)s+=AR[k];return (W-G*(b-a-1))/s;}
+ var rows;if(W<560){rows=[];for(var k=0;k<n;k++)rows.push([k,k+1]);}
+ else{var best=null,bc=1e18;for(var m=0;m<(1<<(n-1));m++){var cut=[0];for(var k=1;k<n;k++)if(m&(1<<(k-1)))cut.push(k);cut.push(n);var c=0,ok=true,rs=[];
+  for(var q=0;q+1<cut.length;q++){var h=H(cut[q],cut[q+1]);if(cut[q+1]-cut[q]>4){ok=false;break;}c+=Math.pow(Math.log(h/T),2);rs.push([cut[q],cut[q+1]]);}
+  if(ok&&c<bc){bc=c;best=rs;}}rows=best;}
+ rows.forEach(function(r){var h=H(r[0],r[1]);var tot=0;for(var k=r[0];k<r[1];k++){var w=(k===r[1]-1)?(W-G*(r[1]-r[0]-1)-tot):Math.floor(AR[k]*h);tot+=w;fs[k].style.flex='0 0 '+w+'px';fs[k].style.maxWidth=w+'px';}});}
+fs.forEach(function(f,i){var im=f.querySelector('img');function set(){if(im.naturalWidth){AR[i]=Math.min(2.1,im.naturalWidth/im.naturalHeight);f.style.setProperty('--ar',AR[i].toFixed(3));layout();}}
+ if(im.complete)set();else im.addEventListener('load',set);});
+var lt;addEventListener('resize',function(){clearTimeout(lt);lt=setTimeout(layout,100)});layout();
+})();
+</script>
+<!--DRAWJ-END-->
+<!--BDCARDS-START-->
+<style>
+/* 브레이크다운 카드: 커버플로우(앞 카드 + 양옆 카드가 살짝 보임), 앞 카드를 누르면 해당 작업으로 이동 */
+.bdc{position:relative;height:clamp(240px,30vw,360px);margin:6px 0 46px;perspective:1400px;user-select:none;touch-action:pan-y}
+.bdc-r{position:absolute;inset:0;transform-style:preserve-3d}
+.bdc-c{position:absolute;left:50%;top:50%;width:min(52%,520px);aspect-ratio:16/10;margin:0;padding:0;border:0;border-radius:4px;overflow:hidden;background:#141817;color:#f3f5f4;cursor:pointer;text-align:left;font:inherit;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.75,.2,1),opacity .6s,filter .6s,box-shadow .6s;box-shadow:0 30px 60px -28px rgba(10,14,13,.55)}
+.bdc-c img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.75,.2,1)}
+.bdc-c::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(8,10,10,.85),rgba(8,10,10,.1) 55%,rgba(8,10,10,.25));pointer-events:none}
+.bdc-c .bn{position:absolute;left:18px;top:14px;z-index:2;font:500 11px/1 "Outfit",sans-serif;letter-spacing:.24em;opacity:.8}
+.bdc-c .bt{position:absolute;left:18px;bottom:16px;right:18px;z-index:2;display:flex;flex-direction:column;gap:4px}
+.bdc-c .bt b{font:500 clamp(17px,1.8vw,24px)/1.15 "Outfit",sans-serif;letter-spacing:.01em}
+.bdc-c .bt small{font-size:12px;opacity:.75;letter-spacing:.06em}
+.bdc-c .bs2{position:absolute;right:14px;top:12px;z-index:2;font:600 10.5px/1.6 "Outfit",sans-serif;letter-spacing:.14em;padding:1px 6px}
+.bdc-c .bs2.new{background:#a9ff14;color:#1e2321}.bdc-c .bs2.soon{border:1px solid rgba(255,255,255,.45);color:#e6ebe8}
+.bdc-c .bph{position:absolute;inset:0;display:grid;place-items:center;font:600 clamp(60px,9vw,120px)/1 "Outfit",sans-serif;color:rgba(255,255,255,.06);letter-spacing:-.02em}
+.bdc-c.on{box-shadow:0 0 0 1px rgba(255,255,255,.25),0 34px 70px -26px rgba(10,14,13,.7)}
+@media(hover:hover){.bdc-c.on:hover img{transform:scale(1.04)}}
+.bdc-c:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.bdc .bdc-a{position:absolute;top:50%;z-index:5;transform:translateY(-50%);width:46px;height:46px;border:0;background:transparent;color:#1e2321;font-size:40px;line-height:1;cursor:pointer;transition:transform .3s,text-shadow .3s}
+html.dk .bdc .bdc-a{color:#fff;text-shadow:0 0 3px #fff,0 0 10px rgba(40,190,255,.9),0 0 22px rgba(40,190,255,.5)}
+.bdc .bdc-a.l{left:0}.bdc .bdc-a.r{right:0}
+@media(hover:hover){.bdc .bdc-a:hover{transform:translateY(-50%) scale(1.15)}}
+.bdc{margin-bottom:18px!important}.bdc-n{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;margin:0 0 8px}.bdc-n button{border:0;background:none;padding:4px 0;font:500 13px/1.4 "Outfit","Zen Kaku Gothic New",sans-serif;letter-spacing:.04em;color:var(--mute);cursor:pointer;border-bottom:1.5px solid transparent;transition:color .25s,border-color .25s}.bdc-n button i{font-style:normal;font-size:11px;margin-right:6px;opacity:.7}.bdc-n button:hover{color:var(--fg)}.bdc-n button.on{color:var(--fg);border-bottom-color:var(--fg)}.bdc-h{text-align:center;margin:0 0 40px;font-size:12.5px;letter-spacing:.08em;color:var(--mute)}.bdc-h b{display:inline-block;margin-left:4px;animation:bdcb 1.6s ease-in-out infinite}@keyframes bdcb{0%,100%{transform:none}50%{transform:translateY(3px)}}html.en .bdc-h .jx,html:not(.en) .bdc-h .ex{display:none}.bdc-d{display:none}
+.bdc-d i{width:6px;height:6px;border-radius:50%;background:var(--line);transition:background .3s,width .3s}
+.bdc-d i.on{width:18px;border-radius:3px;background:var(--fg)}
+@media(max-width:700px){.bdc-c{width:72%}.bdc{height:clamp(200px,52vw,300px)}}
+</style>
+<script>
+(function(){var sec=document.getElementById('breakdown'),arts=[].slice.call(document.querySelectorAll('#breakdown article.bd'));if(!sec||arts.length<2)return;
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var box=document.createElement('div');box.className='bdc';box.setAttribute('role','region');box.setAttribute('aria-label','Breakdown');
+var ring=document.createElement('div');ring.className='bdc-r';box.appendChild(ring);
+var N=arts.length,cur=0,cards=[];
+arts.forEach(function(a,i){var h=a.querySelector('h3'),t=h?h.childNodes[0].textContent.trim():'',jp=(a.querySelector('.bdj')||{}).textContent||'';
+ var im=a.querySelector('.bst:last-child img,.bst:last-child video');var src=im?(im.getAttribute('poster')||im.getAttribute('src')):'';
+ var c=document.createElement('button');c.type='button';c.className='bdc-c';c.setAttribute('aria-label',t);
+ var ready=!!src;
+ c.innerHTML=(ready?'<img alt="" loading="lazy" decoding="async">':'<span class="bph">'+('0'+(i+1)).slice(-2)+'</span>')+'<span class="bn">BREAKDOWN '+('0'+(i+1)).slice(-2)+'</span>'+(ready?(i===0?'<span class="bs2 new">NEW</span>':''):'<span class="bs2 soon">SOON</span>')+'<span class="bt"><b></b><small></small></span>';
+ if(ready)c.querySelector('img').src=src;c.querySelector('.bt b').textContent=t;c.querySelector('.bt small').textContent=jp;
+ c.addEventListener('click',function(e){if(box._moved)return;if(i!==cur){set(i);return;}jump(a);});
+ ring.appendChild(c);cards.push(c);});
+var la=document.createElement('button');la.type='button';la.className='bdc-a l';la.textContent='‹';la.setAttribute('aria-label','前へ');
+var ra=document.createElement('button');ra.type='button';ra.className='bdc-a r';ra.textContent='›';ra.setAttribute('aria-label','次へ');
+box.appendChild(la);box.appendChild(ra);
+var dots=document.createElement('div');dots.className='bdc-n';arts.forEach(function(a,k){var h=a.querySelector('h3'),t=h?h.childNodes[0].textContent.trim():'';var x=document.createElement('button');x.type='button';x.innerHTML='<i>'+('0'+(k+1)).slice(-2)+'</i>';x.appendChild(document.createTextNode(t));x.addEventListener('click',function(){if(k===cur)jump(arts[k]);else set(k);});dots.appendChild(x);});var hint=document.createElement('p');hint.className='bdc-h';hint.innerHTML='<span class="jx">全'+N+'作品のブレイクダウンが下に続きます</span><span class="ex">All '+N+' breakdowns continue below</span> <b aria-hidden="true">↓</b>';
+function off(i){var d=i-cur;if(d>N/2)d-=N;if(d<-N/2)d+=N;return d;}
+function lay(){var w=box.clientWidth,mob=w<700,sx=mob?.62:.5;
+ cards.forEach(function(c,i){var d=off(i),a=Math.abs(d);var x=d*(c.offsetWidth*sx),z=-a*220,ry=-d*38,sc=a?.86:1;
+  if(a>=2){x=0;z=-520;ry=0;sc=.7;}
+  c.style.transform='translate(-50%,-50%) translateX('+x+'px) translateZ('+z+'px) rotateY('+ry+'deg) scale('+sc+')';
+  c.style.zIndex=10-a;c.style.opacity=a>=2?.35:a?.85:1;c.style.filter=a?'brightness(.6) saturate(.75)':'none';c.classList.toggle('on',a===0);c.tabIndex=a===0?0:-1;});
+ [].forEach.call(dots.children,function(x,k){x.classList.toggle('on',k===cur)});}
+function set(i){cur=(i+N)%N;lay();}
+function jump(a){var hd=document.querySelector('header'),hb=hd?hd.getBoundingClientRect().bottom:60;var y=a.getBoundingClientRect().top+scrollY-hb-18;window.scrollTo({top:y,behavior:RM?'auto':'smooth'});}
+la.addEventListener('click',function(){set(cur-1)});ra.addEventListener('click',function(){set(cur+1)});
+box.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){e.preventDefault();set(cur-1)}if(e.key==='ArrowRight'){e.preventDefault();set(cur+1)}});
+var sx0=null;box.addEventListener('pointerdown',function(e){if(e.target.closest('.bdc-a'))return;sx0=e.clientX;box._moved=false;});
+box.addEventListener('pointermove',function(e){if(sx0===null)return;if(Math.abs(e.clientX-sx0)>40){box._moved=true;set(cur+(e.clientX<sx0?1:-1));sx0=e.clientX;}});
+addEventListener('pointerup',function(){sx0=null;setTimeout(function(){box._moved=false},0);});
+var first=arts.findIndex?arts.findIndex(function(a){return a.querySelector('.bst:last-child img,.bst:last-child video')}):0;cur=first>0?first:0;
+var anchor=sec.querySelector('.bds');sec.insertBefore(box,anchor);sec.insertBefore(dots,anchor);sec.insertBefore(hint,anchor);
+lay();addEventListener('resize',lay);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(lay);
+})();
+</script>
+<!--BDCARDS-END-->
+<style>/* 클로버(맨 위로)·꽃(맨 아래로): 마우스를 올리면 빨개지며 살랑 */
+#pgrs svg path,#pflw .pf-p circle{transition:fill .25s}
+#pgrs:hover svg path,#pgrs:focus-visible svg path{fill:#ff1a05!important}
+#pflw:hover .pf-p circle,#pflw:focus-visible .pf-p circle{fill:#ff1a05!important}
+#pgrs svg,#pflw svg{transform-origin:50% 55%}
+@media(prefers-reduced-motion:no-preference){#pgrs:hover svg{animation:pwig .7s cubic-bezier(.3,.7,.3,1)}#pflw:hover svg{animation:pwig2 .8s cubic-bezier(.3,.7,.3,1)}}
+@keyframes pwig{0%{transform:none}25%{transform:rotate(-22deg) scale(1.15)}55%{transform:rotate(14deg) scale(1.08)}80%{transform:rotate(-5deg)}100%{transform:none}}
+@keyframes pwig2{0%{transform:none}25%{transform:rotate(30deg) translateY(-2px) scale(1.15)}55%{transform:rotate(-14deg) translateY(-1px) scale(1.06)}80%{transform:rotate(6deg)}100%{transform:none}}
+</style>
 </body>
 </html>
