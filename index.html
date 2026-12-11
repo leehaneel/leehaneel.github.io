@@ -1937,7 +1937,7 @@ var bg=document.createElement('div');bg.className='hbg';bg.setAttribute('aria-hi
 var im=document.createElement('img');im.src='img/hero/comp_s.jpg';im.alt='';im.decoding='async';bg.appendChild(im);
 {var v=document.createElement('video');v.muted=true;v.defaultMuted=true;v.setAttribute('muted','');v.autoplay=true;v.setAttribute('autoplay','');v.loop=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='auto';v.poster='img/hero/comp_s.jpg';v.src='img/hero/comp_s.mp4';bg.appendChild(v);
  var go=function(){if(!v.paused)return;var p=v.play();if(p&&p.catch)p.catch(function(){});};
- v.addEventListener('canplay',go);['pointerdown','touchstart','keydown','scroll'].forEach(function(t){addEventListener(t,function k(){go();},{passive:true,once:true});});
+ v.addEventListener('canplay',go);v.addEventListener('playing',function(){im.style.visibility='hidden';});['pointerdown','touchstart','keydown','scroll'].forEach(function(t){addEventListener(t,function k(){go();},{passive:true,once:true});});
  if('IntersectionObserver' in window)new IntersectionObserver(function(es){es.forEach(function(e){document.documentElement.classList.toggle('atop',e.isIntersecting);if(e.isIntersecting)go();else v.pause();});},{threshold:.05}).observe(bg);else go();}
 box.insertBefore(bg,box.firstChild);box.classList.add('hbg-on');
 var nm=document.createElement('p');nm.className='hname';nm.innerHTML='<span>LEE HAN</span><span class="hn-r">COMPOSITING · VFX</span>';h.insertAdjacentElement('afterend',nm);
