@@ -1146,7 +1146,7 @@ window.openV3D=function(btn){
 };
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.mv3');if(b){e.preventDefault();openV3D(b);}});
 ['pointerover','focusin','touchstart'].forEach(function(t){document.addEventListener(t,function(e){var b=e.target.closest&&e.target.closest('.mv3');if(b)warm(b);},{passive:true});});
-(function(){var go=function(){[].forEach.call(document.querySelectorAll('.mv3'),warm)};if(document.readyState==='complete')setTimeout(go,300);else window.addEventListener('load',function(){setTimeout(go,300)});setTimeout(go,2500);})();
+/* 3D files are no longer fetched on page load: only when the viewer comes near the screen, is hovered/touched, or opened */
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){io.unobserve(x.target);var go=function(){warm(x.target)};window.requestIdleCallback?requestIdleCallback(go,{timeout:2000}):setTimeout(go,600);}});},{rootMargin:'400px 0px'});[].forEach.call(document.querySelectorAll('.mv3'),function(b){io.observe(b)});}
 (function(){var vs=document.querySelectorAll('.mv3v');if(!vs.length||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 [].forEach.call(vs,function(v){v.muted=true;v.addEventListener('playing',function(){v.classList.add('on')});});
