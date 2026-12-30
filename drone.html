@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><title>DRONE 3Dビューア｜LEE HAN</title>
+<meta name="description" content="LEE HAN（イ・ハン）が制作したドローンの3Dモデル。ドラッグで回転できます。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box;min-width:0}
+html,body{height:100%}body{margin:0;background:#12171a;color:#eef1ec;font:16px/1.5 'Zen Kaku Gothic New','Yu Gothic',sans-serif;overflow:hidden}
+#stage{position:fixed;inset:0;background:radial-gradient(circle at 50% 45%,#2a343a,#12171a 70%);touch-action:none;transition:background .3s}
+#stage.pale{background:radial-gradient(circle at 50% 45%,#f4f6f3,#c9d0cc 80%)}
+canvas{display:block;width:100%;height:100%;cursor:grab}canvas:active{cursor:grabbing}
+header{position:fixed;left:20px;top:14px;pointer-events:none}h1{font:700 32px/1.05 'Chakra Petch',sans-serif;margin:0}
+header p{margin:4px 0 0;font-size:14px}header a{color:inherit;pointer-events:auto;display:inline-block;padding:6px 0}.pale~header{color:#12171a}
+#msg{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);background:#12171a;padding:8px 16px}
+#msg:empty{display:none}
+nav{position:fixed;left:0;right:0;bottom:14px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:0 12px}
+button{font:700 15px/1 inherit;font-family:inherit;min-height:44px;padding:0 18px;border:0;background:#2b363c;color:#eef1ec;cursor:pointer}
+button[aria-pressed=true]{background:#f0a126;color:#12171a}button:focus-visible{outline:3px solid #35d6ea;outline-offset:2px}
+</style></head><body>
+<div id="stage"></div>
+<header><h1>DRONE</h1><p>ドラッグで回転・ホイール／ピンチで拡大</p><p><a href="./">LEE HAN ポートフォリオへ</a></p></header>
+<div id="msg" role="status">モデルを読み込み中…</div>
+<nav aria-label="表示の切り替え"><button data-m="tex" aria-pressed="true">テクスチャ</button><button data-m="wire" aria-pressed="false">ワイヤーフレーム</button><button data-m="clay" aria-pressed="false">グレーモデル</button><button data-k="spin" aria-pressed="true">自動回転</button><button data-k="reset">視点を戻す</button></nav>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/environments/RoomEnvironment.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/libs/meshopt_decoder.js"></script>
+<script>{
+const $=s=>document.querySelector(s),T=window.THREE,stage=$('#stage'),msg=$('#msg');
+const boot=async()=>{
+ const r=new T.WebGLRenderer({antialias:true,alpha:true});r.outputEncoding=T.sRGBEncoding;r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=.72;stage.append(r.domElement);
+ r.domElement.setAttribute('role','img');r.domElement.setAttribute('aria-label','黄色い球体に左右のアームが付いたドローンの3Dモデル');
+ const scene=new T.Scene(),cam=new T.PerspectiveCamera(30,1,.01,1000),ctl=new T.OrbitControls(cam,r.domElement);
+ scene.environment=new T.PMREMGenerator(r).fromScene(new T.RoomEnvironment(),.04).texture;scene.add(cam);
+ for(const[c,i,x,y,z]of[['#ffffff',1.3,-.6,.9,.7],['#26e0ff',.9,-1,.3,-.7],['#ff7ac8',.6,1,.3,-.7]]){const l=new T.DirectionalLight(c,i);l.position.set(x,y,z);cam.add(l)}
+ ctl.enableDamping=true;ctl.autoRotateSpeed=1.4;ctl.autoRotate=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+ $('[data-k=spin]').setAttribute('aria-pressed',ctl.autoRotate);
+ let rad=1;const dir=new T.Vector3(0,.07,1).normalize();
+ const home=()=>{const f=cam.fov*Math.PI/360,d=rad/Math.sin(Math.atan(Math.tan(f)*Math.min(1,cam.aspect*1.05)))*(cam.aspect<1?.98:.74);cam.position.copy(dir).multiplyScalar(d);ctl.target.set(0,0,0);ctl.update()};
+ const size=()=>{const w=stage.clientWidth||1,h=stage.clientHeight||1;r.setPixelRatio(Math.min(devicePixelRatio,2));r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()};
+ const ro=new ResizeObserver(size);ro.observe(stage);size();
+ const loader=new T.GLTFLoader();loader.setMeshoptDecoder(window.MeshoptDecoder);await window.MeshoptDecoder.ready;
+ const get=async(u,label)=>{const q=await fetch(u);if(!q.ok)throw Error(u+' '+q.status);const rd=q.body.getReader(),parts=[];let n=0;for(;;){const{done,value}=await rd.read();if(done)break;parts.push(value);n+=value.length;msg.textContent=label+' '+(n/1e6).toFixed(1)+' MB'}
+  return new Promise(async(ok,no)=>loader.parse(await new Blob(parts).arrayBuffer(),'',g=>ok(g.scene),no))};
+ const M={};let off;
+ const add=(k,o)=>{if(!off){const b=new T.Box3().setFromObject(o);off=b.getCenter(new T.Vector3());rad=b.getSize(new T.Vector3()).length()/2;cam.near=rad/100;cam.far=rad*40;cam.updateProjectionMatrix();ctl.minDistance=rad*.6;ctl.maxDistance=rad*9;home()}o.position.sub(off);scene.add(o);M[k]=o};
+ const clay=new T.MeshStandardMaterial({color:'#8d9491',roughness:.75,metalness:0,side:T.DoubleSide,polygonOffset:true,polygonOffsetFactor:1,polygonOffsetUnits:1,envMapIntensity:.4});
+ let mode='tex';
+ const show=()=>{if(M.tex)M.tex.visible=mode==='tex';if(M.wire){M.wire.visible=mode!=='tex';M.wire.traverse(o=>{if(o.isLine)o.visible=mode==='wire'})}stage.classList.toggle('pale',mode!=='tex');document.querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===mode))};
+ const need={};
+ const load=k=>need[k]??=get('img/model/drone_'+k+'.glb',k==='tex'?'モデルを読み込み中…':'ワイヤーを読み込み中…').then(o=>{o.traverse(m=>{if(k==='wire'&&m.isMesh)m.material=clay;if(m.isLine)m.material=new T.LineBasicMaterial({color:'#1b2226',transparent:true,opacity:.55});if(k==='tex'&&m.isMesh)[].concat(m.material).forEach(a=>{a.side=T.DoubleSide;a.envMapIntensity=.8;if(/glass/.test(a.name))m.visible=false})});add(k,o);msg.textContent='';show()}).catch(e=>{delete need[k];console.error(e);msg.textContent='読み込めませんでした。もう一度開いてください。'});
+ r.setAnimationLoop(()=>{ctl.update();r.render(scene,cam)});
+ $('nav').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.m){mode=b.dataset.m;show();load(mode==='tex'?'tex':'wire')}else if(b.dataset.k==='spin'){ctl.autoRotate=!ctl.autoRotate;b.setAttribute('aria-pressed',ctl.autoRotate)}else home()});
+ await load('tex');window.ready=1;
+};
+if(T)boot().catch(e=>{console.error(e);msg.textContent='このブラウザでは3Dを表示できません。'});else msg.textContent='ビューアを読み込めませんでした。';
+}</script></body></html>
